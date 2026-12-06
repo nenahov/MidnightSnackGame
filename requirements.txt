@@ -1,2 +1,2 @@
-aiogram~=3.17.0
-colorama~=0.4.6
+aiogram==3.34.0
+pillow==13.0.0

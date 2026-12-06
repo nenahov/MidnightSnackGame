@@ -153,6 +153,7 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+.idea/
 
 # pytype static type analyzer
 .pytype/
@@ -170,3 +171,5 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 /my_keys.py
+/midnight_snack.db
+/midnight_snack.db-*
